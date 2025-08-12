@@ -1,0 +1,100 @@
+
+
+.form-container {
+/* background: linear-gradient(135deg, #e3f0ff 0%, #f9f9f9 100%); */
+background-color: rgb(240, 244, 248);
+border-radius: 12px;
+border: solid 2px #bcd;
+box-shadow: 0 8px 32px rgba(44,62,80,0.18);
+padding: 2.5rem 2rem;
+width: 500px;
+min-height: 60vh;
+margin: 2rem auto;
+display: flex;
+flex-direction: column;
+align-items: center;
+animation: fadeIn 0.6s ease;
+}
+.form-container h2 {
+  margin-bottom: 1.5rem;
+  color: #182848;
+  font-size: 1.6rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+.form-container form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.form-container input,
+.form-container select {
+  padding: 0.7rem 1rem;
+  border: 1px solid #bcd;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s;
+}
+.form-container input:focus,
+.form-container select:focus {
+  border-color: #4b6cb7;
+}
+.form-container button {
+  background: linear-gradient(90deg, #4b6cb7 0%, #182848 100%);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.8rem 1.2rem;
+  font-size: 1.08rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 0.5rem;
+}
+.form-container button:hover {
+  background: #182848;
+}
+.alert-success {
+  background: #e6ffed;
+  color: #1a7f37;
+  border-radius: 6px;
+  padding: 0.7rem 1rem;
+  margin-top: 1rem;
+  box-shadow: 0 2px 8px rgba(44,62,80,0.06);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+@media (max-width: 600px) {
+  .form-container {
+    width: 90%;
+    padding: 2rem 1rem;
+    height: auto;
+    animation: fadeIn 0.6s ease;
+  }
+
+  .form-container h2 {
+    font-size: 1.3rem;
+    text-align: center;
+  }
+
+  .form-container input,
+  .form-container select {
+    font-size: 0.95rem;
+    padding: 0.6rem 0.8rem;
+  }
+
+  .form-container button {
+    font-size: 1rem;
+    padding: 0.7rem 1rem;
+  }
+}
+@media (max-width: 360px) {
+  .form-container{
+    width: 98%;
+    min-height: 53vh;
+    animation: fadeIn 0.6s ease;
+  }
+}

@@ -1,0 +1,54 @@
+.navbar {
+  background-color: rgba(0, 0, 0, 0.08);
+
+ /* Transparent dark */
+  backdrop-filter: blur(8px);         
+  transition: background-color 0.4s ease;
+}
+
+.navbar .nav-link {
+  color: white !important;              
+  font-weight: bold;
+  margin-right: 20px;
+}
+
+.navbar .nav-link:hover {
+  color: #ffc107 !important;            
+}
+
+.navbar .navbar-brand span {
+  color: white;                         
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.navbar.scrolled {
+  background-color: rgba(255, 255, 255, 0.95); /* White background on scroll */
+}
+
+.navbar.scrolled .nav-link {
+  color: black !important;
+}
+
+.navbar.scrolled .navbar-brand span {
+  color: black;
+}
+.navbar .nav-link {
+  position: relative;
+}
+
+.navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: #ffc107;
+  transition: width 0.3s ease-in-out;
+}
+
+.navbar .nav-link:hover::after {
+  width: 100%;
+}
+

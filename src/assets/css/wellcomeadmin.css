@@ -1,0 +1,127 @@
+/* Base Dashboard Wrapper */
+.dashboard-wrapper {
+  padding: 2rem;
+  /* background: linear-gradient(to right, #e0ecf8, #d2e4f9); */
+  /* min-height: 100vh; */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header */
+.welcome-header {
+ font-size: 38px;
+      font-weight: 600;
+      color: #2c3e50;
+      margin-bottom: 50px;
+      text-align: left;
+      padding-left: 20px;
+      font-family: 'Poppins', sans-serif;
+      animation: fadeInDown 0.8s ease;
+      position: relative;
+}
+
+/* Highlight Admin Name */
+.admin-name {
+  color: #2196f3;
+  font-weight: 700;
+}
+ .welcome-header::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 3px;
+      background: #007bff;
+      margin: 10px 0 0 20px;
+      border-radius: 3px;
+    }
+/* Waving Hand Emoji Animation */
+@keyframes wave-hand {
+  0%   { transform: rotate( 0.0deg) }
+  10%  { transform: rotate(14.0deg) }
+  20%  { transform: rotate(-8.0deg) }
+  30%  { transform: rotate(14.0deg) }
+  40%  { transform: rotate(-4.0deg) }
+  50%  { transform: rotate(10.0deg) }
+  60%  { transform: rotate( 0.0deg) }
+  100% { transform: rotate( 0.0deg) }
+}
+
+.emoji {
+  font-size: 1.8rem;
+  margin-left: 0.4rem;
+  display: inline-block;
+  transform-origin: 70% 70%;
+  animation: wave-hand 2s infinite ease-in-out;
+}
+
+/* Cards Layout */
+.card-container {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Individual Card Styling */
+.dashboard-card {
+  background: white;
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+  width: 280px;
+  text-align: center;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+}
+
+.dashboard-card .card-body {
+  padding: 2rem 1.5rem;
+}
+
+/* Icon inside cards */
+.dashboard-icon {
+  font-size: 2.5rem;
+  color: #1976d2;
+  margin-bottom: 1rem;
+}
+
+/* Card Title */
+.dashboard-card h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #2c3e50;
+}
+
+/* Card Description */
+.dashboard-card p {
+  font-size: 0.95rem;
+  color: #777;
+}
+@media (max-width: 768px) {
+  .dashboard-wrapper {
+    padding: 1rem;
+  }
+
+  .welcome-header {
+    font-size: 1.6rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .card-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .dashboard-card {
+    width: 90%;
+    max-width: 360px;
+  }
+
+  .emoji {
+    font-size: 1.5rem;
+  }
+}
